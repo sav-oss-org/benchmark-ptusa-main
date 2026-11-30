@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1795786407484,
+  "lastUpdate": 1796076103755,
   "repoUrl": "https://github.com/sav-oss-org/ptusa_main",
   "entries": {
     "C++ Benchmark": [
@@ -132448,6 +132448,76 @@ window.BENCHMARK_DATA = {
             "value": 80.60546794798306,
             "unit": "us/iter",
             "extra": "iterations: 8689\ncpu: 80.60372516975485 us\nthreads: 1"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "Dzmitry Ivaniuk",
+            "username": "idzm",
+            "email": "dzimitriy@gmail.com"
+          },
+          "committer": {
+            "name": "GitHub",
+            "username": "web-flow",
+            "email": "noreply@github.com"
+          },
+          "id": "fc66e1dd8ff03b6d6878c673570011bb14145169",
+          "message": "test: Isolate params file tests in temp directories (#1660)\n\nRun each params_manager and SRAM test that touches files in its\nown isolated working directory. The RAII helper TempCwd switches\nstd::filesystem::current_path to a salted\nptusa_<test>_<pid>_<salt> directory (mode 0700) below the ctest\nworking directory, restores it afterwards and removes the\ndirectory with all files the test has written, so the shared\neeprom.bin, nvram.bin and test_sram*.bin files can no longer\nrace between parallel ctest jobs (#1652).\n\nThe RESOURCE_LOCK params_files group in CMakeLists.txt becomes\nunnecessary and is removed; the ten tests join the regular\nparallel set.\n\nCloses #1657\n\n\nAI-assisted: Zed agent (model: qwen3.8-flash-next-unsloth-ud-iq4_xs, local)\n\nCo-authored-by: Zed AI Agent <253101093+zed-agent@users.noreply.github.com>",
+          "timestamp": "2026-11-30T06:55:45Z",
+          "url": "https://github.com/sav-oss-org/ptusa_main/commit/fc66e1dd8ff03b6d6878c673570011bb14145169"
+        },
+        "date": 1796076102915,
+        "tool": "googlecpp",
+        "benches": [
+          {
+            "name": "write_devices_service/\"no compression\"",
+            "value": 16.971480427045375,
+            "unit": "us/iter",
+            "extra": "iterations: 41307\ncpu: 16.969329048345315 us\nthreads: 1"
+          },
+          {
+            "name": "write_devices_service/\"with compression\"",
+            "value": 83.79872260765102,
+            "unit": "us/iter",
+            "extra": "iterations: 8360\ncpu: 83.79466722488036 us\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"clean\"/40",
+            "value": 34.77498271834108,
+            "unit": "ns/iter",
+            "extra": "iterations: 20189036\ncpu: 34.771554273319445 ns\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"clean\"/200",
+            "value": 176.44834934775065,
+            "unit": "ns/iter",
+            "extra": "iterations: 3970279\ncpu: 176.41000896914295 ns\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"clean\"/1000",
+            "value": 837.6195478138055,
+            "unit": "ns/iter",
+            "extra": "iterations: 852525\ncpu: 837.5811442479694 ns\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"LF every 10th char\"/40",
+            "value": 34.841329777926,
+            "unit": "ns/iter",
+            "extra": "iterations: 20326221\ncpu: 34.836951689150695 ns\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"LF every 10th char\"/200",
+            "value": 177.0428116220207,
+            "unit": "ns/iter",
+            "extra": "iterations: 3947643\ncpu: 177.03486384153774 ns\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"LF every 10th char\"/1000",
+            "value": 840.4986303791435,
+            "unit": "ns/iter",
+            "extra": "iterations: 825776\ncpu: 840.4638061653529 ns\nthreads: 1"
           }
         ]
       }
