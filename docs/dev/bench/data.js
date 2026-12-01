@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796093223892,
+  "lastUpdate": 1796107964139,
   "repoUrl": "https://github.com/sav-oss-org/ptusa_main",
   "entries": {
     "C++ Benchmark": [
@@ -132586,6 +132586,38 @@ window.BENCHMARK_DATA = {
             "value": 578.8338900484217,
             "unit": "ns/iter",
             "extra": "iterations: 1219355\ncpu: 578.8396283280916 ns\nthreads: 1"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "sav-oss-org",
+            "username": "sav-oss-org"
+          },
+          "committer": {
+            "name": "sav-oss-org",
+            "username": "sav-oss-org"
+          },
+          "id": "743ccc0f53e0fe97fc93af6ff6a400f0e5935152",
+          "message": "fix: Propagate `DI_VIRT` through `P_DT` filter",
+          "timestamp": "2026-11-26T13:21:30Z",
+          "url": "https://github.com/sav-oss-org/ptusa_main/pull/1638/commits/743ccc0f53e0fe97fc93af6ff6a400f0e5935152"
+        },
+        "date": 1796107963551,
+        "tool": "googlecpp",
+        "benches": [
+          {
+            "name": "write_devices_service/\"no compression\"",
+            "value": 9.482468648741497,
+            "unit": "us/iter",
+            "extra": "iterations: 75611\ncpu: 9.481693523429131 us\nthreads: 1"
+          },
+          {
+            "name": "write_devices_service/\"with compression\"",
+            "value": 66.00924275534456,
+            "unit": "us/iter",
+            "extra": "iterations: 10525\ncpu: 66.00649700712589 us\nthreads: 1"
           }
         ]
       }
