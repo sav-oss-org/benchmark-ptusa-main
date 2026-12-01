@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796128385767,
+  "lastUpdate": 1796129121213,
   "repoUrl": "https://github.com/sav-oss-org/ptusa_main",
   "entries": {
     "C++ Benchmark": [
@@ -133118,6 +133118,76 @@ window.BENCHMARK_DATA = {
             "value": 105.4982722222205,
             "unit": "us/iter",
             "extra": "iterations: 6660\ncpu: 105.46342792792794 us\nthreads: 1"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "idzm",
+            "username": "idzm",
+            "email": "dzimitriy@gmail.com"
+          },
+          "committer": {
+            "name": "idzm",
+            "username": "idzm",
+            "email": "dzimitriy@gmail.com"
+          },
+          "id": "03b14156ac31b0dbf948b5b1ecac261dba116ff5",
+          "message": "ci: Run the shuffled pass in its own job\n\nThe main_test.shuffle_order pass detects order dependencies, not regressions of the reviewed change, and its RUN_SERIAL property blocks the parallel ctest run while it executes. Move it to a dedicated Ubuntu GCC matrix entry with its own ctest -R step and exclude it from the regular ctest -j runs. Guard the coverage, benchmark, valgrind, and artifact steps so the new entry builds only main_test.\n\nCo-authored-by: Zed AI Agent <253101093+zed-agent@users.noreply.github.com>\nAI-assisted: Zed agent (model: qwen3.8-flash-next-unsloth-ud-iq4_xs, local)",
+          "timestamp": "2026-12-01T12:40:02Z",
+          "url": "https://github.com/sav-oss-org/ptusa_main/commit/03b14156ac31b0dbf948b5b1ecac261dba116ff5"
+        },
+        "date": 1796129120841,
+        "tool": "googlecpp",
+        "benches": [
+          {
+            "name": "write_devices_service/\"no compression\"",
+            "value": 13.815407310807947,
+            "unit": "us/iter",
+            "extra": "iterations: 50610\ncpu: 13.808955937561747 us\nthreads: 1"
+          },
+          {
+            "name": "write_devices_service/\"with compression\"",
+            "value": 85.63225684805249,
+            "unit": "us/iter",
+            "extra": "iterations: 8141\ncpu: 85.56719764156736 us\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"clean\"/40",
+            "value": 24.682338162606147,
+            "unit": "ns/iter",
+            "extra": "iterations: 28409179\ncpu: 24.66974592965182 ns\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"clean\"/200",
+            "value": 119.53800199930659,
+            "unit": "ns/iter",
+            "extra": "iterations: 5856034\ncpu: 119.52985262722177 ns\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"clean\"/1000",
+            "value": 557.0059232703712,
+            "unit": "ns/iter",
+            "extra": "iterations: 1256907\ncpu: 556.9623194078798 ns\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"LF every 10th char\"/40",
+            "value": 24.67071017653338,
+            "unit": "ns/iter",
+            "extra": "iterations: 28289614\ncpu: 24.657010201694504 ns\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"LF every 10th char\"/200",
+            "value": 119.25776608954419,
+            "unit": "ns/iter",
+            "extra": "iterations: 5562291\ncpu: 119.21527892014286 ns\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"LF every 10th char\"/1000",
+            "value": 556.5725031497448,
+            "unit": "ns/iter",
+            "extra": "iterations: 1258035\ncpu: 556.3437463981531 ns\nthreads: 1"
           }
         ]
       }
