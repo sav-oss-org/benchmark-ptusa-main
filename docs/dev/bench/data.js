@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796195325026,
+  "lastUpdate": 1796197396331,
   "repoUrl": "https://github.com/sav-oss-org/ptusa_main",
   "entries": {
     "C++ Benchmark": [
@@ -133656,6 +133656,38 @@ window.BENCHMARK_DATA = {
             "value": 645.7647139223918,
             "unit": "ns/iter",
             "extra": "iterations: 1082818\ncpu: 645.7840117175741 ns\nthreads: 1"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "idzm",
+            "username": "idzm"
+          },
+          "committer": {
+            "name": "idzm",
+            "username": "idzm"
+          },
+          "id": "06b01a9a25d1c4ab7b455c8b7dece86f7ffff1d7",
+          "message": "chore: Format all sources with `clang-format`, document style",
+          "timestamp": "2026-11-12T09:07:17Z",
+          "url": "https://github.com/sav-oss-org/ptusa_main/pull/1511/commits/06b01a9a25d1c4ab7b455c8b7dece86f7ffff1d7"
+        },
+        "date": 1796197395785,
+        "tool": "googlecpp",
+        "benches": [
+          {
+            "name": "write_devices_service/\"no compression\"",
+            "value": 9.911082271916344,
+            "unit": "us/iter",
+            "extra": "iterations: 72309\ncpu: 9.909832717918931 us\nthreads: 1"
+          },
+          {
+            "name": "write_devices_service/\"with compression\"",
+            "value": 66.91288808582948,
+            "unit": "us/iter",
+            "extra": "iterations: 8855\ncpu: 66.90728718238285 us\nthreads: 1"
           }
         ]
       }
