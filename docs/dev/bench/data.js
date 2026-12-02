@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796187878849,
+  "lastUpdate": 1796193012694,
   "repoUrl": "https://github.com/sav-oss-org/ptusa_main",
   "entries": {
     "C++ Benchmark": [
@@ -133524,6 +133524,38 @@ window.BENCHMARK_DATA = {
             "value": 60.38061926169266,
             "unit": "us/iter",
             "extra": "iterations: 11567\ncpu: 60.36361096222009 us\nthreads: 1"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "sav-oss-org",
+            "username": "sav-oss-org"
+          },
+          "committer": {
+            "name": "sav-oss-org",
+            "username": "sav-oss-org"
+          },
+          "id": "d3350c69f8f62d9c448f3e3a30091ff7b0b0c22b",
+          "message": "fix: Validate recipe file paths against traversal",
+          "timestamp": "2026-11-26T13:21:30Z",
+          "url": "https://github.com/sav-oss-org/ptusa_main/pull/1628/commits/d3350c69f8f62d9c448f3e3a30091ff7b0b0c22b"
+        },
+        "date": 1796193011891,
+        "tool": "googlecpp",
+        "benches": [
+          {
+            "name": "write_devices_service/\"no compression\"",
+            "value": 13.820826599758833,
+            "unit": "us/iter",
+            "extra": "iterations: 50617\ncpu: 13.815789300037537 us\nthreads: 1"
+          },
+          {
+            "name": "write_devices_service/\"with compression\"",
+            "value": 86.50278450423316,
+            "unit": "us/iter",
+            "extra": "iterations: 8028\ncpu: 86.49884828101644 us\nthreads: 1"
           }
         ]
       }
