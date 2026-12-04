@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796371950013,
+  "lastUpdate": 1796373986855,
   "repoUrl": "https://github.com/sav-oss-org/ptusa_main",
   "entries": {
     "C++ Benchmark": [
@@ -134366,6 +134366,74 @@ window.BENCHMARK_DATA = {
             "value": 564.0165459362231,
             "unit": "ns/iter",
             "extra": "iterations: 1204888\ncpu: 564.0071608315462 ns\nthreads: 1"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "SergeiSilakov",
+            "username": "SergeiSilakov"
+          },
+          "committer": {
+            "name": "SergeiSilakov",
+            "username": "SergeiSilakov"
+          },
+          "id": "292cc7d025c3e32a7aa5bd696cab661608fe4cc6",
+          "message": "Adds ACF application packaging for the `AXC F 2000 EA`",
+          "timestamp": "2026-11-10T15:49:27Z",
+          "url": "https://github.com/sav-oss-org/ptusa_main/pull/1681/commits/292cc7d025c3e32a7aa5bd696cab661608fe4cc6"
+        },
+        "date": 1796373986210,
+        "tool": "googlecpp",
+        "benches": [
+          {
+            "name": "write_devices_service/\"no compression\"",
+            "value": 17.333979919477784,
+            "unit": "us/iter",
+            "extra": "iterations: 39989\ncpu: 17.328145665057892 us\nthreads: 1"
+          },
+          {
+            "name": "write_devices_service/\"with compression\"",
+            "value": 109.88700489731512,
+            "unit": "us/iter",
+            "extra": "iterations: 6330\ncpu: 109.84249115323854 us\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"clean\"/40",
+            "value": 30.200202345153883,
+            "unit": "ns/iter",
+            "extra": "iterations: 22302486\ncpu: 30.18218681989084 ns\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"clean\"/200",
+            "value": 138.17048406307174,
+            "unit": "ns/iter",
+            "extra": "iterations: 5042442\ncpu: 138.07016203656875 ns\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"clean\"/1000",
+            "value": 638.0426928316961,
+            "unit": "ns/iter",
+            "extra": "iterations: 1099482\ncpu: 638.0018608763032 ns\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"LF every 10th char\"/40",
+            "value": 30.207263814494638,
+            "unit": "ns/iter",
+            "extra": "iterations: 23150013\ncpu: 30.2047729303651 ns\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"LF every 10th char\"/200",
+            "value": 138.45442482412318,
+            "unit": "ns/iter",
+            "extra": "iterations: 5062043\ncpu: 138.45121386760232 ns\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"LF every 10th char\"/1000",
+            "value": 644.8846676292274,
+            "unit": "ns/iter",
+            "extra": "iterations: 1099856\ncpu: 644.6625085465738 ns\nthreads: 1"
           }
         ]
       }
