@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796664262967,
+  "lastUpdate": 1796664587182,
   "repoUrl": "https://github.com/sav-oss-org/ptusa_main",
   "entries": {
     "C++ Benchmark": [
@@ -134978,6 +134978,76 @@ window.BENCHMARK_DATA = {
             "value": 534.9737779633402,
             "unit": "ns/iter",
             "extra": "iterations: 1312522\ncpu: 534.8684456336733 ns\nthreads: 1"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "Dzmitry Ivaniuk",
+            "username": "idzm",
+            "email": "dzimitriy@gmail.com"
+          },
+          "committer": {
+            "name": "GitHub",
+            "username": "web-flow",
+            "email": "noreply@github.com"
+          },
+          "id": "910212ea31fbb0c6993b8aff400f835f7c1714cb",
+          "message": "build: Bump project version to `2026.11.11.2` (#1698)\n\nPatch release to ship the glibc-compatible Linux.7z\nbaseline from #1696 and the SRAM path resolution fix\nfrom #1690.\n\n\nAI-assisted: Zed agent (model: qwen3.8-flash-next-unsloth-ud-iq4_xs, local)\n\nCo-authored-by: Zed AI Agent <253101093+zed-agent@users.noreply.github.com>",
+          "timestamp": "2026-12-07T17:20:06Z",
+          "url": "https://github.com/sav-oss-org/ptusa_main/commit/910212ea31fbb0c6993b8aff400f835f7c1714cb"
+        },
+        "date": 1796664586683,
+        "tool": "googlecpp",
+        "benches": [
+          {
+            "name": "write_devices_service/\"no compression\"",
+            "value": 15.779027398489067,
+            "unit": "us/iter",
+            "extra": "iterations: 44601\ncpu: 15.778431223515167 us\nthreads: 1"
+          },
+          {
+            "name": "write_devices_service/\"with compression\"",
+            "value": 79.53292561419669,
+            "unit": "us/iter",
+            "extra": "iterations: 8792\ncpu: 79.53209042311192 us\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"clean\"/40",
+            "value": 30.86586516085345,
+            "unit": "ns/iter",
+            "extra": "iterations: 22626411\ncpu: 30.86545015910831 ns\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"clean\"/200",
+            "value": 149.9415576546392,
+            "unit": "ns/iter",
+            "extra": "iterations: 4654074\ncpu: 149.93770038894957 ns\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"clean\"/1000",
+            "value": 671.3761813116025,
+            "unit": "ns/iter",
+            "extra": "iterations: 1044390\ncpu: 671.3418665441077 ns\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"LF every 10th char\"/40",
+            "value": 30.93715866509526,
+            "unit": "ns/iter",
+            "extra": "iterations: 22667437\ncpu: 30.932154173407415 ns\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"LF every 10th char\"/200",
+            "value": 150.0556721472398,
+            "unit": "ns/iter",
+            "extra": "iterations: 4679198\ncpu: 150.02951595551207 ns\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"LF every 10th char\"/1000",
+            "value": 671.8258584258441,
+            "unit": "ns/iter",
+            "extra": "iterations: 1042577\ncpu: 671.8276616499304 ns\nthreads: 1"
           }
         ]
       }
