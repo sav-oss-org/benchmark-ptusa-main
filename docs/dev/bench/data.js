@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796640548106,
+  "lastUpdate": 1796646753879,
   "repoUrl": "https://github.com/sav-oss-org/ptusa_main",
   "entries": {
     "C++ Benchmark": [
@@ -134638,6 +134638,74 @@ window.BENCHMARK_DATA = {
             "value": 556.6330551770938,
             "unit": "ns/iter",
             "extra": "iterations: 1260323\ncpu: 556.4775870947368 ns\nthreads: 1"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "idzm",
+            "username": "idzm"
+          },
+          "committer": {
+            "name": "idzm",
+            "username": "idzm"
+          },
+          "id": "5843539f72ae0e16564532f2dc1e5a69279d6482",
+          "message": "fix: Pin Linux package build to Ubuntu 22.04",
+          "timestamp": "2026-11-12T09:07:17Z",
+          "url": "https://github.com/sav-oss-org/ptusa_main/pull/1695/commits/5843539f72ae0e16564532f2dc1e5a69279d6482"
+        },
+        "date": 1796646753160,
+        "tool": "googlecpp",
+        "benches": [
+          {
+            "name": "write_devices_service/\"no compression\"",
+            "value": 17.373022187160466,
+            "unit": "us/iter",
+            "extra": "iterations: 40564\ncpu: 17.370667932156593 us\nthreads: 1"
+          },
+          {
+            "name": "write_devices_service/\"with compression\"",
+            "value": 115.24537826226099,
+            "unit": "us/iter",
+            "extra": "iterations: 6284\ncpu: 115.23555171865056 us\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"clean\"/40",
+            "value": 30.66513165534174,
+            "unit": "ns/iter",
+            "extra": "iterations: 23183108\ncpu: 30.660913497879566 ns\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"clean\"/200",
+            "value": 141.21213437489513,
+            "unit": "ns/iter",
+            "extra": "iterations: 5009537\ncpu: 141.18601539423705 ns\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"clean\"/1000",
+            "value": 637.7650851190946,
+            "unit": "ns/iter",
+            "extra": "iterations: 1099577\ncpu: 637.563289337627 ns\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"LF every 10th char\"/40",
+            "value": 30.810063707696305,
+            "unit": "ns/iter",
+            "extra": "iterations: 23174123\ncpu: 30.80317481701465 ns\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"LF every 10th char\"/200",
+            "value": 138.57338991238706,
+            "unit": "ns/iter",
+            "extra": "iterations: 4825343\ncpu: 138.5336091133831 ns\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"LF every 10th char\"/1000",
+            "value": 637.9943174431902,
+            "unit": "ns/iter",
+            "extra": "iterations: 1092290\ncpu: 637.8397550101159 ns\nthreads: 1"
           }
         ]
       }
