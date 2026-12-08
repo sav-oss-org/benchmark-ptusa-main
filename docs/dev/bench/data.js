@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796711129138,
+  "lastUpdate": 1796711248659,
   "repoUrl": "https://github.com/sav-oss-org/ptusa_main",
   "entries": {
     "C++ Benchmark": [
@@ -136138,6 +136138,74 @@ window.BENCHMARK_DATA = {
             "value": 556.0225143728487,
             "unit": "ns/iter",
             "extra": "iterations: 1256886\ncpu: 555.9758259698975 ns\nthreads: 1"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "idzm",
+            "username": "idzm"
+          },
+          "committer": {
+            "name": "idzm",
+            "username": "idzm"
+          },
+          "id": "b5d02ddc0a42d4fee3e7ce0dc56afbfc0e846c92",
+          "message": "feat: Add `PSD_SC_IOL S9 AE` signal tower support",
+          "timestamp": "2026-11-12T09:07:17Z",
+          "url": "https://github.com/sav-oss-org/ptusa_main/pull/1517/commits/b5d02ddc0a42d4fee3e7ce0dc56afbfc0e846c92"
+        },
+        "date": 1796711248040,
+        "tool": "googlecpp",
+        "benches": [
+          {
+            "name": "write_devices_service/\"no compression\"",
+            "value": 9.670618065640314,
+            "unit": "us/iter",
+            "extra": "iterations: 72303\ncpu: 9.669866367923875 us\nthreads: 1"
+          },
+          {
+            "name": "write_devices_service/\"with compression\"",
+            "value": 68.77236875920126,
+            "unit": "us/iter",
+            "extra": "iterations: 7471\ncpu: 68.74796038013652 us\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"clean\"/40",
+            "value": 21.495670196455748,
+            "unit": "ns/iter",
+            "extra": "iterations: 31204880\ncpu: 21.48753470611008 ns\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"clean\"/200",
+            "value": 107.60728347459825,
+            "unit": "ns/iter",
+            "extra": "iterations: 6573813\ncpu: 107.59300348214956 ns\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"clean\"/1000",
+            "value": 488.2471125370843,
+            "unit": "ns/iter",
+            "extra": "iterations: 1429369\ncpu: 488.22387221214365 ns\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"LF every 10th char\"/40",
+            "value": 20.97669620052856,
+            "unit": "ns/iter",
+            "extra": "iterations: 31162987\ncpu: 20.969444520834912 ns\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"LF every 10th char\"/200",
+            "value": 106.62728612962243,
+            "unit": "ns/iter",
+            "extra": "iterations: 6584327\ncpu: 106.59191440522319 ns\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"LF every 10th char\"/1000",
+            "value": 501.1052300000074,
+            "unit": "ns/iter",
+            "extra": "iterations: 1000000\ncpu: 501.07971100000003 ns\nthreads: 1"
           }
         ]
       }
