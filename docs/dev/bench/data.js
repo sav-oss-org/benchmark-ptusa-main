@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796706512861,
+  "lastUpdate": 1796707911160,
   "repoUrl": "https://github.com/sav-oss-org/ptusa_main",
   "entries": {
     "C++ Benchmark": [
@@ -135254,6 +135254,74 @@ window.BENCHMARK_DATA = {
             "value": 461.67570609733036,
             "unit": "ns/iter",
             "extra": "iterations: 1530738\ncpu: 461.65366509487535 ns\nthreads: 1"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "idzm",
+            "username": "idzm"
+          },
+          "committer": {
+            "name": "idzm",
+            "username": "idzm"
+          },
+          "id": "fbb174c1b9ed49cf41d25f165ef773bdfbb3d948",
+          "message": "Adds `PTUSA_PAC_DATA_DIR` build option for `AXC F 2000 EA`",
+          "timestamp": "2026-11-12T09:07:17Z",
+          "url": "https://github.com/sav-oss-org/ptusa_main/pull/1700/commits/fbb174c1b9ed49cf41d25f165ef773bdfbb3d948"
+        },
+        "date": 1796707910559,
+        "tool": "googlecpp",
+        "benches": [
+          {
+            "name": "write_devices_service/\"no compression\"",
+            "value": 15.694999551288102,
+            "unit": "us/iter",
+            "extra": "iterations: 44572\ncpu: 15.6948802611505 us\nthreads: 1"
+          },
+          {
+            "name": "write_devices_service/\"with compression\"",
+            "value": 79.60032244527459,
+            "unit": "us/iter",
+            "extra": "iterations: 8817\ncpu: 79.59984575252354 us\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"clean\"/40",
+            "value": 31.02081965498125,
+            "unit": "ns/iter",
+            "extra": "iterations: 22444224\ncpu: 31.020278357585447 ns\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"clean\"/200",
+            "value": 150.63144304073649,
+            "unit": "ns/iter",
+            "extra": "iterations: 4640957\ncpu: 150.59735976868566 ns\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"clean\"/1000",
+            "value": 671.8461124050413,
+            "unit": "ns/iter",
+            "extra": "iterations: 1039473\ncpu: 671.7151575846609 ns\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"LF every 10th char\"/40",
+            "value": 30.939658824781738,
+            "unit": "ns/iter",
+            "extra": "iterations: 22545600\ncpu: 30.935077443048748 ns\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"LF every 10th char\"/200",
+            "value": 150.85619234682846,
+            "unit": "ns/iter",
+            "extra": "iterations: 4614664\ncpu: 150.85361469437424 ns\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"LF every 10th char\"/1000",
+            "value": 674.8710233228405,
+            "unit": "ns/iter",
+            "extra": "iterations: 1044685\ncpu: 674.8533969569776 ns\nthreads: 1"
           }
         ]
       }
