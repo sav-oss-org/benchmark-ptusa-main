@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796710832923,
+  "lastUpdate": 1796710944452,
   "repoUrl": "https://github.com/sav-oss-org/ptusa_main",
   "entries": {
     "C++ Benchmark": [
@@ -136002,6 +136002,74 @@ window.BENCHMARK_DATA = {
             "value": 679.2524393583365,
             "unit": "ns/iter",
             "extra": "iterations: 1033571\ncpu: 679.2412364511001 ns\nthreads: 1"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "idzm",
+            "username": "idzm"
+          },
+          "committer": {
+            "name": "idzm",
+            "username": "idzm"
+          },
+          "id": "64d89bd730f339f7ba00004f783f6b9fb51e4234",
+          "message": "build: Add CMake script for PLCnext SDK presets",
+          "timestamp": "2026-11-12T09:07:17Z",
+          "url": "https://github.com/sav-oss-org/ptusa_main/pull/1528/commits/64d89bd730f339f7ba00004f783f6b9fb51e4234"
+        },
+        "date": 1796710943935,
+        "tool": "googlecpp",
+        "benches": [
+          {
+            "name": "write_devices_service/\"no compression\"",
+            "value": 17.051964697021695,
+            "unit": "us/iter",
+            "extra": "iterations: 41158\ncpu: 17.050777758880415 us\nthreads: 1"
+          },
+          {
+            "name": "write_devices_service/\"with compression\"",
+            "value": 104.94631331316162,
+            "unit": "us/iter",
+            "extra": "iterations: 6610\ncpu: 104.9428376701967 us\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"clean\"/40",
+            "value": 30.244155065674306,
+            "unit": "ns/iter",
+            "extra": "iterations: 23151971\ncpu: 30.243040041817597 ns\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"clean\"/200",
+            "value": 139.16381732493397,
+            "unit": "ns/iter",
+            "extra": "iterations: 5061052\ncpu: 139.12754996392056 ns\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"clean\"/1000",
+            "value": 638.3692702389693,
+            "unit": "ns/iter",
+            "extra": "iterations: 1098017\ncpu: 638.2033529535515 ns\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"LF every 10th char\"/40",
+            "value": 30.372845470056195,
+            "unit": "ns/iter",
+            "extra": "iterations: 23129349\ncpu: 30.363888754499744 ns\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"LF every 10th char\"/200",
+            "value": 138.32711549821587,
+            "unit": "ns/iter",
+            "extra": "iterations: 5076901\ncpu: 138.31927508533246 ns\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"LF every 10th char\"/1000",
+            "value": 637.4083889324811,
+            "unit": "ns/iter",
+            "extra": "iterations: 1099687\ncpu: 637.3794634291396 ns\nthreads: 1"
           }
         ]
       }
