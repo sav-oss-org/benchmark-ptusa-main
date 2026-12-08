@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796709655511,
+  "lastUpdate": 1796709880017,
   "repoUrl": "https://github.com/sav-oss-org/ptusa_main",
   "entries": {
     "C++ Benchmark": [
@@ -135526,6 +135526,74 @@ window.BENCHMARK_DATA = {
             "value": 642.3669600859314,
             "unit": "ns/iter",
             "extra": "iterations: 1086159\ncpu: 642.229830991595 ns\nthreads: 1"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "idzm",
+            "username": "idzm"
+          },
+          "committer": {
+            "name": "idzm",
+            "username": "idzm"
+          },
+          "id": "efe7bcc48827e2c4faeecec2dddbf81da7b18c7a",
+          "message": "feat: Add IFM DP2200 AI IO-Link converter",
+          "timestamp": "2026-11-12T09:07:17Z",
+          "url": "https://github.com/sav-oss-org/ptusa_main/pull/1516/commits/efe7bcc48827e2c4faeecec2dddbf81da7b18c7a"
+        },
+        "date": 1796709879663,
+        "tool": "googlecpp",
+        "benches": [
+          {
+            "name": "write_devices_service/\"no compression\"",
+            "value": 17.48817526310504,
+            "unit": "us/iter",
+            "extra": "iterations: 40288\ncpu: 17.48599170969023 us\nthreads: 1"
+          },
+          {
+            "name": "write_devices_service/\"with compression\"",
+            "value": 105.14302752842818,
+            "unit": "us/iter",
+            "extra": "iterations: 6684\ncpu: 105.0991659186116 us\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"clean\"/40",
+            "value": 30.282732667160882,
+            "unit": "ns/iter",
+            "extra": "iterations: 23184675\ncpu: 30.277748857812313 ns\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"clean\"/200",
+            "value": 138.27735760785222,
+            "unit": "ns/iter",
+            "extra": "iterations: 5074402\ncpu: 138.2539672655024 ns\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"clean\"/1000",
+            "value": 636.7941973475934,
+            "unit": "ns/iter",
+            "extra": "iterations: 1093431\ncpu: 636.7595531862554 ns\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"LF every 10th char\"/40",
+            "value": 32.12652170347063,
+            "unit": "ns/iter",
+            "extra": "iterations: 23116856\ncpu: 32.12458692479632 ns\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"LF every 10th char\"/200",
+            "value": 137.9315833995929,
+            "unit": "ns/iter",
+            "extra": "iterations: 5046553\ncpu: 137.9221744030034 ns\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"LF every 10th char\"/1000",
+            "value": 637.3598844445313,
+            "unit": "ns/iter",
+            "extra": "iterations: 1098347\ncpu: 637.3250284290847 ns\nthreads: 1"
           }
         ]
       }
