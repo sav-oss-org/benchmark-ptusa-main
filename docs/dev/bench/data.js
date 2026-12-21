@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797876853072,
+  "lastUpdate": 1797878509635,
   "repoUrl": "https://github.com/sav-oss-org/ptusa_main",
   "entries": {
     "C++ Benchmark": [
@@ -138928,6 +138928,76 @@ window.BENCHMARK_DATA = {
             "value": 636.5264125773754,
             "unit": "ns/iter",
             "extra": "iterations: 1089197\ncpu: 636.4846772438776 ns\nthreads: 1"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "Dzmitry Ivaniuk",
+            "username": "idzm",
+            "email": "dzimitriy@gmail.com"
+          },
+          "committer": {
+            "name": "GitHub",
+            "username": "web-flow",
+            "email": "noreply@github.com"
+          },
+          "id": "85d0f1f3dc58cc3f8644d01856d0ab2514379828",
+          "message": "build: Move the project to `C++20` (#1659)\n\n* build: Try C++20\n\nExperimental bump of CMAKE_CXX_STANDARD from 17 to 20 to see whether\nthe whole CI matrix still passes. Locally it already builds clean\nwith MSVC 19.50 (781/781 tests) and GCC 13.3 (786/786 tests), and\nthe AXCF2152 2024.0 SDK toolchain (GCC 11.4) cross-compiles all\ntargets without changes.\n\nCo-authored-by: Zed AI Agent <253101093+zed-agent@users.noreply.github.com>\nAI-assisted: Zed agent (model: qwen3.8-flash-next-unsloth-ud-iq4_xs, local)\n\n* docs: Set the C++ baseline to C++20\n\nThe standard bump is proven by the full CI matrix. Align the\ncoding guidance with the oldest toolchain in that matrix, GCC\n11.4 (PLCnext SDK 2024 LTS): no std::format, no modules.\n\nCo-authored-by: Zed AI Agent <253101093+zed-agent@users.noreply.github.com>\nAI-assisted: Zed agent (model: qwen3.8-flash-next-unsloth-ud-iq4_xs, local)\n\n---------\n\nCo-authored-by: Zed AI Agent <253101093+zed-agent@users.noreply.github.com>",
+          "timestamp": "2026-12-21T07:37:46Z",
+          "url": "https://github.com/sav-oss-org/ptusa_main/commit/85d0f1f3dc58cc3f8644d01856d0ab2514379828"
+        },
+        "date": 1797878508943,
+        "tool": "googlecpp",
+        "benches": [
+          {
+            "name": "write_devices_service/\"no compression\"",
+            "value": 16.409744578200886,
+            "unit": "us/iter",
+            "extra": "iterations: 42698\ncpu: 16.408195161365875 us\nthreads: 1"
+          },
+          {
+            "name": "write_devices_service/\"with compression\"",
+            "value": 82.58565357858762,
+            "unit": "us/iter",
+            "extra": "iterations: 8481\ncpu: 82.56779011908972 us\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"clean\"/40",
+            "value": 37.95250071671878,
+            "unit": "ns/iter",
+            "extra": "iterations: 18514932\ncpu: 37.94521627192583 ns\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"clean\"/200",
+            "value": 184.27737472085806,
+            "unit": "ns/iter",
+            "extra": "iterations: 3800952\ncpu: 184.20396574331903 ns\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"clean\"/1000",
+            "value": 876.6019671999734,
+            "unit": "ns/iter",
+            "extra": "iterations: 797987\ncpu: 876.3737153612776 ns\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"LF every 10th char\"/40",
+            "value": 37.82773339158132,
+            "unit": "ns/iter",
+            "extra": "iterations: 18477841\ncpu: 37.82501034617626 ns\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"LF every 10th char\"/200",
+            "value": 184.56423022105946,
+            "unit": "ns/iter",
+            "extra": "iterations: 3795830\ncpu: 184.5473485377375 ns\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"LF every 10th char\"/1000",
+            "value": 884.4725960920423,
+            "unit": "ns/iter",
+            "extra": "iterations: 793354\ncpu: 884.3973157001794 ns\nthreads: 1"
           }
         ]
       }
