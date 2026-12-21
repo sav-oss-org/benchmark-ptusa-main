@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797843206106,
+  "lastUpdate": 1797846229719,
   "repoUrl": "https://github.com/sav-oss-org/ptusa_main",
   "entries": {
     "C++ Benchmark": [
@@ -138316,6 +138316,74 @@ window.BENCHMARK_DATA = {
             "value": 556.1879641878116,
             "unit": "ns/iter",
             "extra": "iterations: 1259458\ncpu: 556.1522631163563 ns\nthreads: 1"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "sav-oss-org",
+            "username": "sav-oss-org"
+          },
+          "committer": {
+            "name": "sav-oss-org",
+            "username": "sav-oss-org"
+          },
+          "id": "1424168e5c706c438fe8001800b41939776cf641",
+          "message": "deps: Update `Lua` from `5.1` to `5.5`",
+          "timestamp": "2026-12-14T09:21:40Z",
+          "url": "https://github.com/sav-oss-org/ptusa_main/pull/1289/commits/1424168e5c706c438fe8001800b41939776cf641"
+        },
+        "date": 1797846229054,
+        "tool": "googlecpp",
+        "benches": [
+          {
+            "name": "write_devices_service/\"no compression\"",
+            "value": 11.60092640361722,
+            "unit": "us/iter",
+            "extra": "iterations: 60166\ncpu: 11.599448991124557 us\nthreads: 1"
+          },
+          {
+            "name": "write_devices_service/\"with compression\"",
+            "value": 61.416362392563364,
+            "unit": "us/iter",
+            "extra": "iterations: 11402\ncpu: 61.41198202069813 us\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"clean\"/40",
+            "value": 32.483201724102905,
+            "unit": "ns/iter",
+            "extra": "iterations: 21569029\ncpu: 32.48240168808712 ns\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"clean\"/200",
+            "value": 117.33325302386076,
+            "unit": "ns/iter",
+            "extra": "iterations: 5960276\ncpu: 117.32761066769389 ns\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"clean\"/1000",
+            "value": 530.4315700296057,
+            "unit": "ns/iter",
+            "extra": "iterations: 1319663\ncpu: 530.4034431517746 ns\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"LF every 10th char\"/40",
+            "value": 32.44367533760391,
+            "unit": "ns/iter",
+            "extra": "iterations: 21587089\ncpu: 32.44237432847015 ns\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"LF every 10th char\"/200",
+            "value": 117.31717872715896,
+            "unit": "ns/iter",
+            "extra": "iterations: 5977614\ncpu: 117.31068717384557 ns\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"LF every 10th char\"/1000",
+            "value": 531.3375619363757,
+            "unit": "ns/iter",
+            "extra": "iterations: 1318087\ncpu: 531.3308461429328 ns\nthreads: 1"
           }
         ]
       }
