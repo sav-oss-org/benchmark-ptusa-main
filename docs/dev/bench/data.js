@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797940584683,
+  "lastUpdate": 1797946970958,
   "repoUrl": "https://github.com/sav-oss-org/ptusa_main",
   "entries": {
     "C++ Benchmark": [
@@ -139270,6 +139270,74 @@ window.BENCHMARK_DATA = {
             "value": 448.4723475433499,
             "unit": "ns/iter",
             "extra": "iterations: 1253668\ncpu: 448.4065972809385 ns\nthreads: 1"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "idzm",
+            "username": "idzm"
+          },
+          "committer": {
+            "name": "idzm",
+            "username": "idzm"
+          },
+          "id": "01c3a367e85034e6a255a2b6a7eee1394a7ca230",
+          "message": "feat: Add ThinkTop V50 cleaning pulse bit",
+          "timestamp": "2026-11-12T09:07:17Z",
+          "url": "https://github.com/sav-oss-org/ptusa_main/pull/1693/commits/01c3a367e85034e6a255a2b6a7eee1394a7ca230"
+        },
+        "date": 1797946970541,
+        "tool": "googlecpp",
+        "benches": [
+          {
+            "name": "write_devices_service/\"no compression\"",
+            "value": 13.782078038387374,
+            "unit": "us/iter",
+            "extra": "iterations: 50693\ncpu: 13.780982384155603 us\nthreads: 1"
+          },
+          {
+            "name": "write_devices_service/\"with compression\"",
+            "value": 81.18485338608106,
+            "unit": "us/iter",
+            "extra": "iterations: 8594\ncpu: 81.17398138235977 us\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"clean\"/40",
+            "value": 24.58530063669754,
+            "unit": "ns/iter",
+            "extra": "iterations: 28479424\ncpu: 24.583214288322676 ns\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"clean\"/200",
+            "value": 112.09368017348984,
+            "unit": "ns/iter",
+            "extra": "iterations: 6252102\ncpu: 112.08391497771473 ns\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"clean\"/1000",
+            "value": 564.146689829927,
+            "unit": "ns/iter",
+            "extra": "iterations: 1259467\ncpu: 563.9865744795217 ns\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"LF every 10th char\"/40",
+            "value": 24.97985037634758,
+            "unit": "ns/iter",
+            "extra": "iterations: 28442963\ncpu: 24.84273400067358 ns\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"LF every 10th char\"/200",
+            "value": 111.96973156038771,
+            "unit": "ns/iter",
+            "extra": "iterations: 6224305\ncpu: 111.96264032691208 ns\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"LF every 10th char\"/1000",
+            "value": 556.6352098424385,
+            "unit": "ns/iter",
+            "extra": "iterations: 1258063\ncpu: 556.4406281720392 ns\nthreads: 1"
           }
         ]
       }
