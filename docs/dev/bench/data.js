@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797954312933,
+  "lastUpdate": 1797955214084,
   "repoUrl": "https://github.com/sav-oss-org/ptusa_main",
   "entries": {
     "C++ Benchmark": [
@@ -139678,6 +139678,76 @@ window.BENCHMARK_DATA = {
             "value": 638.2124877897814,
             "unit": "ns/iter",
             "extra": "iterations: 1100515\ncpu: 638.0588624416749 ns\nthreads: 1"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "Dzmitry Ivaniuk",
+            "username": "idzm",
+            "email": "dzimitriy@gmail.com"
+          },
+          "committer": {
+            "name": "GitHub",
+            "username": "web-flow",
+            "email": "noreply@github.com"
+          },
+          "id": "f650cbd444d715aa6cc13f2dc24e181c882a7a8f",
+          "message": "fix: Make `PAC` data directory configurable (#1700)\n\n* fix: Make the PAC data directory a build option\n\nAdd cache variable `PTUSA_PAC_DATA_DIR` (default `/opt/main`) and\nuse it instead of the hard-coded path in the PLCnext build. The\n`AXCF2000EA` presets set `/home/admin/main` because `/opt/main`\nrequires root privileges on the `AXC F 2000 EA`. Replace the fixed\nbuffers in `cip_stats` with `std::string` so longer prefixes\ncannot overflow them.\n\nCo-authored-by: Zed AI Agent <253101093+zed-agent@users.noreply.github.com>\nAI-assisted: Zed agent (model: qwen3.8-flash-next-unsloth-ud-iq4_xs, local)\n\n* fix: Route stats files through shared safe paths\n\nExtract the validated recipe path machinery of #1621 into\nPAC/common/data_path and use it from cip_stats: statistics files\nnow get the same traversal, device-name and symbolic-link guards\nas recipe files, and `PTUSA_PAC_DATA_DIR` is applied in a single\nplace. On the controller the save also loses the `system(\"chmod\n777 ...\")` shell call: the mode is set with `fchmod` on the\nalready opened `O_NOFOLLOW` descriptor, mirroring mcaRec.\n\nMakeSafeRecipePath keeps its API and recipe log label as a thin\nwrapper, so the existing RecipePathValidation tests stay green.\n\nCo-authored-by: Zed AI Agent <253101093+zed-agent@users.noreply.github.com>\nAI-assisted: Zed agent (model: qwen3.8-flash-next-unsloth-ud-iq4_xs, local)\n\n* fix: Trim stale tail from saved stats file\n\nOpenDataFile opens without O_TRUNC, so a shorter serialization\nleft the tail of a longer previous cipstats.base behind. Check\nthe fwrite result and truncate the descriptor to the new size.\n\nReported-by: Copilot <222021924+Copilot@users.noreply.github.com>\n\nCo-authored-by: Zed AI Agent <253101093+zed-agent@users.noreply.github.com>\nAI-assisted: Zed agent (model: qwen3.8-flash-next-unsloth-ud-iq4_xs, local)\n\n* fix: Harden data file open and load paths\n\nAddress review on #1700:\n- loads open O_RDONLY instead of O_RDWR, so readable but\n  non-writable data files stay loadable as ifstream was;\n- propagate the fdopen errno through failed_errno and keep\n  it across the close() that may clobber errno;\n- MakeSafeDataPath refuses existing non-regular leaves, so\n  a FIFO or directory never reaches fseek/ftell as an\n  unseekable stream; loadFromFile also reports failed\n  seek/tell instead of parsing an empty buffer.\n\nCo-authored-by: Zed AI Agent <253101093+zed-agent@users.noreply.github.com>\nAI-assisted: Zed agent (model: qwen3.8-flash-next-unsloth-ud-iq4_xs, local)\n\n* chore: Format rebased code with clang-format\n\nCo-authored-by: Zed AI Agent <253101093+zed-agent@users.noreply.github.com>\nAI-assisted: Zed agent (model: qwen3.8-flash-next-unsloth-ud-iq4_xs, local)\n\n---------\n\nCo-authored-by: Zed AI Agent <253101093+zed-agent@users.noreply.github.com>",
+          "timestamp": "2026-12-22T15:41:35Z",
+          "url": "https://github.com/sav-oss-org/ptusa_main/commit/f650cbd444d715aa6cc13f2dc24e181c882a7a8f"
+        },
+        "date": 1797955213573,
+        "tool": "googlecpp",
+        "benches": [
+          {
+            "name": "write_devices_service/\"no compression\"",
+            "value": 17.27886205587569,
+            "unit": "us/iter",
+            "extra": "iterations: 39516\ncpu: 17.276186076525967 us\nthreads: 1"
+          },
+          {
+            "name": "write_devices_service/\"with compression\"",
+            "value": 114.21038106757145,
+            "unit": "us/iter",
+            "extra": "iterations: 6201\ncpu: 114.16644025157231 us\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"clean\"/40",
+            "value": 28.307615771094493,
+            "unit": "ns/iter",
+            "extra": "iterations: 24748341\ncpu: 28.299893718128413 ns\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"clean\"/200",
+            "value": 138.7270390055093,
+            "unit": "ns/iter",
+            "extra": "iterations: 5063130\ncpu: 138.69389073557264 ns\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"clean\"/1000",
+            "value": 638.306768705745,
+            "unit": "ns/iter",
+            "extra": "iterations: 1100624\ncpu: 638.1410508947653 ns\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"LF every 10th char\"/40",
+            "value": 28.13958886128105,
+            "unit": "ns/iter",
+            "extra": "iterations: 24890188\ncpu: 28.133616989956014 ns\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"LF every 10th char\"/200",
+            "value": 139.58602885429616,
+            "unit": "ns/iter",
+            "extra": "iterations: 5066213\ncpu: 139.5653216712364 ns\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"LF every 10th char\"/1000",
+            "value": 637.7661230959189,
+            "unit": "ns/iter",
+            "extra": "iterations: 1100378\ncpu: 637.7688585195267 ns\nthreads: 1"
           }
         ]
       }
