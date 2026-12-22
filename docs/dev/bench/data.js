@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797949532233,
+  "lastUpdate": 1797951222027,
   "repoUrl": "https://github.com/sav-oss-org/ptusa_main",
   "entries": {
     "C++ Benchmark": [
@@ -139474,6 +139474,74 @@ window.BENCHMARK_DATA = {
             "value": 642.041013584824,
             "unit": "ns/iter",
             "extra": "iterations: 1096149\ncpu: 642.0207243723255 ns\nthreads: 1"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "sav-oss-org",
+            "username": "sav-oss-org"
+          },
+          "committer": {
+            "name": "sav-oss-org",
+            "username": "sav-oss-org"
+          },
+          "id": "57c5b4487ede7532c9bcd98bed784b45cf4869d9",
+          "message": "fix: Suppress FB alarm when I/O node is offline",
+          "timestamp": "2026-12-14T09:21:40Z",
+          "url": "https://github.com/sav-oss-org/ptusa_main/pull/1728/commits/57c5b4487ede7532c9bcd98bed784b45cf4869d9"
+        },
+        "date": 1797951221510,
+        "tool": "googlecpp",
+        "benches": [
+          {
+            "name": "write_devices_service/\"no compression\"",
+            "value": 17.45925825500709,
+            "unit": "us/iter",
+            "extra": "iterations: 40642\ncpu: 17.458236184242903 us\nthreads: 1"
+          },
+          {
+            "name": "write_devices_service/\"with compression\"",
+            "value": 112.51259426823307,
+            "unit": "us/iter",
+            "extra": "iterations: 6211\ncpu: 112.50653356947353 us\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"clean\"/40",
+            "value": 30.164935837828157,
+            "unit": "ns/iter",
+            "extra": "iterations: 22823651\ncpu: 30.16267515657331 ns\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"clean\"/200",
+            "value": 137.5073715131386,
+            "unit": "ns/iter",
+            "extra": "iterations: 4925990\ncpu: 137.45369479028582 ns\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"clean\"/1000",
+            "value": 637.0245156332123,
+            "unit": "ns/iter",
+            "extra": "iterations: 1098238\ncpu: 636.7790752095625 ns\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"LF every 10th char\"/40",
+            "value": 30.305047999568096,
+            "unit": "ns/iter",
+            "extra": "iterations: 23210521\ncpu: 30.29490574554532 ns\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"LF every 10th char\"/200",
+            "value": 137.14574807912294,
+            "unit": "ns/iter",
+            "extra": "iterations: 5101165\ncpu: 137.09301600712783 ns\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"LF every 10th char\"/1000",
+            "value": 637.0190762647497,
+            "unit": "ns/iter",
+            "extra": "iterations: 1066561\ncpu: 636.7712667161089 ns\nthreads: 1"
           }
         ]
       }
