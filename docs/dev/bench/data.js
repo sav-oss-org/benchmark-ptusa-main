@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1798022799664,
+  "lastUpdate": 1798024668125,
   "repoUrl": "https://github.com/sav-oss-org/ptusa_main",
   "entries": {
     "C++ Benchmark": [
@@ -139816,6 +139816,74 @@ window.BENCHMARK_DATA = {
             "value": 639.9884712003419,
             "unit": "ns/iter",
             "extra": "iterations: 1096298\ncpu: 639.9210160011232 ns\nthreads: 1"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "sav-oss-org",
+            "username": "sav-oss-org"
+          },
+          "committer": {
+            "name": "sav-oss-org",
+            "username": "sav-oss-org"
+          },
+          "id": "50b15635344eae808c232869f18bfb5c18f57752",
+          "message": "fix: Drop node_dev error when node comm is lost",
+          "timestamp": "2026-12-14T09:21:40Z",
+          "url": "https://github.com/sav-oss-org/ptusa_main/pull/1732/commits/50b15635344eae808c232869f18bfb5c18f57752"
+        },
+        "date": 1798024667593,
+        "tool": "googlecpp",
+        "benches": [
+          {
+            "name": "write_devices_service/\"no compression\"",
+            "value": 17.628046253328176,
+            "unit": "us/iter",
+            "extra": "iterations: 39435\ncpu: 17.62631811842272 us\nthreads: 1"
+          },
+          {
+            "name": "write_devices_service/\"with compression\"",
+            "value": 112.49796038647627,
+            "unit": "us/iter",
+            "extra": "iterations: 6210\ncpu: 112.48623687600647 us\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"clean\"/40",
+            "value": 31.737229875702763,
+            "unit": "ns/iter",
+            "extra": "iterations: 22090525\ncpu: 31.733751008633785 ns\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"clean\"/200",
+            "value": 146.8205992390464,
+            "unit": "ns/iter",
+            "extra": "iterations: 4849684\ncpu: 146.81011876237713 ns\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"clean\"/1000",
+            "value": 720.5386787288348,
+            "unit": "ns/iter",
+            "extra": "iterations: 971852\ncpu: 720.4829922663116 ns\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"LF every 10th char\"/40",
+            "value": 31.697236250766775,
+            "unit": "ns/iter",
+            "extra": "iterations: 22064339\ncpu: 31.694846466961916 ns\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"LF every 10th char\"/200",
+            "value": 144.41603938193646,
+            "unit": "ns/iter",
+            "extra": "iterations: 4846284\ncpu: 144.4024603180499 ns\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"LF every 10th char\"/1000",
+            "value": 717.0364074985772,
+            "unit": "ns/iter",
+            "extra": "iterations: 976612\ncpu: 716.938333749739 ns\nthreads: 1"
           }
         ]
       }
