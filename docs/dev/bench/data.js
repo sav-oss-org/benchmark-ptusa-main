@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1798298692687,
+  "lastUpdate": 1798299408086,
   "repoUrl": "https://github.com/sav-oss-org/ptusa_main",
   "entries": {
     "C++ Benchmark": [
@@ -140564,6 +140564,74 @@ window.BENCHMARK_DATA = {
             "value": 448.2213954480952,
             "unit": "ns/iter",
             "extra": "iterations: 1573989\ncpu: 448.1900527894408 ns\nthreads: 1"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "sav-oss-org",
+            "username": "sav-oss-org"
+          },
+          "committer": {
+            "name": "sav-oss-org",
+            "username": "sav-oss-org"
+          },
+          "id": "3b967cafdcb7f449bcf8ae8b3aab0e4e7751bc16",
+          "message": "ci: Smoke-test Tracy cross build on AXCF2000",
+          "timestamp": "2026-12-14T09:21:40Z",
+          "url": "https://github.com/sav-oss-org/ptusa_main/pull/1736/commits/3b967cafdcb7f449bcf8ae8b3aab0e4e7751bc16"
+        },
+        "date": 1798299407498,
+        "tool": "googlecpp",
+        "benches": [
+          {
+            "name": "write_devices_service/\"no compression\"",
+            "value": 15.783965386806749,
+            "unit": "us/iter",
+            "extra": "iterations: 43885\ncpu: 15.782682738976872 us\nthreads: 1"
+          },
+          {
+            "name": "write_devices_service/\"with compression\"",
+            "value": 82.43139163364653,
+            "unit": "us/iter",
+            "extra": "iterations: 8582\ncpu: 82.42864949895129 us\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"clean\"/40",
+            "value": 29.14856568320203,
+            "unit": "ns/iter",
+            "extra": "iterations: 24164571\ncpu: 29.146952246741733 ns\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"clean\"/200",
+            "value": 148.68634048407134,
+            "unit": "ns/iter",
+            "extra": "iterations: 4690481\ncpu: 148.69034817537906 ns\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"clean\"/1000",
+            "value": 679.9012237958108,
+            "unit": "ns/iter",
+            "extra": "iterations: 1026887\ncpu: 679.9161933104614 ns\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"LF every 10th char\"/40",
+            "value": 29.107155661754827,
+            "unit": "ns/iter",
+            "extra": "iterations: 23894855\ncpu: 29.107498706311464 ns\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"LF every 10th char\"/200",
+            "value": 148.5718001856249,
+            "unit": "ns/iter",
+            "extra": "iterations: 4715336\ncpu: 148.55568765407165 ns\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"LF every 10th char\"/1000",
+            "value": 678.8856536398613,
+            "unit": "ns/iter",
+            "extra": "iterations: 1031279\ncpu: 678.8745121349315 ns\nthreads: 1"
           }
         ]
       }
