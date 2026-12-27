@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1798370436556,
+  "lastUpdate": 1798393949567,
   "repoUrl": "https://github.com/sav-oss-org/ptusa_main",
   "entries": {
     "C++ Benchmark": [
@@ -140904,6 +140904,74 @@ window.BENCHMARK_DATA = {
             "value": 660.957158172116,
             "unit": "ns/iter",
             "extra": "iterations: 1097899\ncpu: 660.9585717811926 ns\nthreads: 1"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "idzm",
+            "username": "idzm"
+          },
+          "committer": {
+            "name": "idzm",
+            "username": "idzm"
+          },
+          "id": "20ab8888c29e900fe033d26d99ad7160b21c9fa3",
+          "message": "fix: Saturate reconnect backoff, fix exit codes",
+          "timestamp": "2026-11-12T09:07:17Z",
+          "url": "https://github.com/sav-oss-org/ptusa_main/pull/1743/commits/20ab8888c29e900fe033d26d99ad7160b21c9fa3"
+        },
+        "date": 1798393948991,
+        "tool": "googlecpp",
+        "benches": [
+          {
+            "name": "write_devices_service/\"no compression\"",
+            "value": 17.17590418604728,
+            "unit": "us/iter",
+            "extra": "iterations: 40850\ncpu: 17.17471681762546 us\nthreads: 1"
+          },
+          {
+            "name": "write_devices_service/\"with compression\"",
+            "value": 107.86815174013864,
+            "unit": "us/iter",
+            "extra": "iterations: 6465\ncpu: 107.85731631863884 us\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"clean\"/40",
+            "value": 28.108833582148165,
+            "unit": "ns/iter",
+            "extra": "iterations: 24940822\ncpu: 28.106809992068424 ns\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"clean\"/200",
+            "value": 138.3223826668468,
+            "unit": "ns/iter",
+            "extra": "iterations: 5073055\ncpu: 138.3086355263249 ns\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"clean\"/1000",
+            "value": 637.240020871864,
+            "unit": "ns/iter",
+            "extra": "iterations: 1100046\ncpu: 637.2286822551059 ns\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"LF every 10th char\"/40",
+            "value": 28.10266332558208,
+            "unit": "ns/iter",
+            "extra": "iterations: 24987482\ncpu: 28.101062724127214 ns\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"LF every 10th char\"/200",
+            "value": 138.86866497009837,
+            "unit": "ns/iter",
+            "extra": "iterations: 5065130\ncpu: 138.86522675627285 ns\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"LF every 10th char\"/1000",
+            "value": 649.15218869895,
+            "unit": "ns/iter",
+            "extra": "iterations: 1096816\ncpu: 649.1201149509131 ns\nthreads: 1"
           }
         ]
       }
