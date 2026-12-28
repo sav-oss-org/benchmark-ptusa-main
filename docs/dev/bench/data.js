@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1798471516458,
+  "lastUpdate": 1798487296584,
   "repoUrl": "https://github.com/sav-oss-org/ptusa_main",
   "entries": {
     "C++ Benchmark": [
@@ -141720,6 +141720,76 @@ window.BENCHMARK_DATA = {
             "value": 502.7231468416784,
             "unit": "ns/iter",
             "extra": "iterations: 1395469\ncpu: 502.69878012338495 ns\nthreads: 1"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "Dzmitry Ivaniuk",
+            "username": "idzm",
+            "email": "dzimitriy@gmail.com"
+          },
+          "committer": {
+            "name": "GitHub",
+            "username": "web-flow",
+            "email": "noreply@github.com"
+          },
+          "id": "eb64ab7b54b7cac9cf79e337fec18939a702f981",
+          "message": "test: Print shuffle seed and failed test names (#1754)\n\n* test: Print shuffle seed and failed test names\n\nThe brief gtest printer never prints the random seed, so the\nshuffled CTest run logged no way to repeat an order. Run the\nbinary through cmake/RunShuffledTests.cmake: it picks the seed\n([1, 99999] from epoch seconds), prints it with the repeat\ncommand, and on failure lists the failed tests extracted from\nthe \"[  FAILED  ] Suite.Test\" lines.\n\nCo-authored-by: Zed AI Agent <253101093+zed-agent@users.noreply.github.com>\nAI-assisted: Zed agent (model: qwen3.8-flash-next-unsloth-ud-iq4_xs, local)\n\n* chore: End empty line at the file end\n\n---------\n\nCo-authored-by: Zed AI Agent <253101093+zed-agent@users.noreply.github.com>",
+          "timestamp": "2026-12-28T14:47:54Z",
+          "url": "https://github.com/sav-oss-org/ptusa_main/commit/eb64ab7b54b7cac9cf79e337fec18939a702f981"
+        },
+        "date": 1798487296186,
+        "tool": "googlecpp",
+        "benches": [
+          {
+            "name": "write_devices_service/\"no compression\"",
+            "value": 16.599869232255376,
+            "unit": "us/iter",
+            "extra": "iterations: 41394\ncpu: 16.599917113591342 us\nthreads: 1"
+          },
+          {
+            "name": "write_devices_service/\"with compression\"",
+            "value": 83.03237582082711,
+            "unit": "us/iter",
+            "extra": "iterations: 8528\ncpu: 83.02678365384617 us\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"clean\"/40",
+            "value": 37.57512938004761,
+            "unit": "ns/iter",
+            "extra": "iterations: 18684102\ncpu: 37.57463403914196 ns\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"clean\"/200",
+            "value": 184.3845054021502,
+            "unit": "ns/iter",
+            "extra": "iterations: 3795710\ncpu: 184.37470723527352 ns\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"clean\"/1000",
+            "value": 876.5668739172165,
+            "unit": "ns/iter",
+            "extra": "iterations: 799998\ncpu: 876.3967034917594 ns\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"LF every 10th char\"/40",
+            "value": 37.572351972040465,
+            "unit": "ns/iter",
+            "extra": "iterations: 18634537\ncpu: 37.56929479922144 ns\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"LF every 10th char\"/200",
+            "value": 184.45729188407336,
+            "unit": "ns/iter",
+            "extra": "iterations: 3799313\ncpu: 184.4459740484661 ns\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"LF every 10th char\"/1000",
+            "value": 876.2191264522635,
+            "unit": "ns/iter",
+            "extra": "iterations: 797827\ncpu: 876.171665035152 ns\nthreads: 1"
           }
         ]
       }
