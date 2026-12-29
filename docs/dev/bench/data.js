@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1798487296584,
+  "lastUpdate": 1798522843089,
   "repoUrl": "https://github.com/sav-oss-org/ptusa_main",
   "entries": {
     "C++ Benchmark": [
@@ -141790,6 +141790,74 @@ window.BENCHMARK_DATA = {
             "value": 876.2191264522635,
             "unit": "ns/iter",
             "extra": "iterations: 797827\ncpu: 876.171665035152 ns\nthreads: 1"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "idzm",
+            "username": "idzm"
+          },
+          "committer": {
+            "name": "idzm",
+            "username": "idzm"
+          },
+          "id": "40c29f6debe501cebb240aa47c7e510db88982fc",
+          "message": "perf: Remove cycle sleeps, add min cycle guard",
+          "timestamp": "2026-11-12T09:07:17Z",
+          "url": "https://github.com/sav-oss-org/ptusa_main/pull/1738/commits/40c29f6debe501cebb240aa47c7e510db88982fc"
+        },
+        "date": 1798522842690,
+        "tool": "googlecpp",
+        "benches": [
+          {
+            "name": "write_devices_service/\"no compression\"",
+            "value": 9.414007448964481,
+            "unit": "us/iter",
+            "extra": "iterations: 74507\ncpu: 9.413425704967318 us\nthreads: 1"
+          },
+          {
+            "name": "write_devices_service/\"with compression\"",
+            "value": 67.34895057791923,
+            "unit": "us/iter",
+            "extra": "iterations: 10036\ncpu: 67.34747877640493 us\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"clean\"/40",
+            "value": 18.83341516398528,
+            "unit": "ns/iter",
+            "extra": "iterations: 36223183\ncpu: 18.83178838811597 ns\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"clean\"/200",
+            "value": 96.4536378612595,
+            "unit": "ns/iter",
+            "extra": "iterations: 7247239\ncpu: 96.45158521748762 ns\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"clean\"/1000",
+            "value": 438.5287062552655,
+            "unit": "ns/iter",
+            "extra": "iterations: 1610851\ncpu: 438.50880807722143 ns\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"LF every 10th char\"/40",
+            "value": 19.57095220323963,
+            "unit": "ns/iter",
+            "extra": "iterations: 37610164\ncpu: 19.56983816927784 ns\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"LF every 10th char\"/200",
+            "value": 97.80512096950862,
+            "unit": "ns/iter",
+            "extra": "iterations: 7217852\ncpu: 97.78398892080358 ns\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"LF every 10th char\"/1000",
+            "value": 442.5691161456325,
+            "unit": "ns/iter",
+            "extra": "iterations: 1596530\ncpu: 442.4886672972007 ns\nthreads: 1"
           }
         ]
       }
