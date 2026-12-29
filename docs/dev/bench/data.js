@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1798534918154,
+  "lastUpdate": 1798535374522,
   "repoUrl": "https://github.com/sav-oss-org/ptusa_main",
   "entries": {
     "C++ Benchmark": [
@@ -142538,6 +142538,74 @@ window.BENCHMARK_DATA = {
             "value": 532.8191565700033,
             "unit": "ns/iter",
             "extra": "iterations: 1302989\ncpu: 532.8050612860123 ns\nthreads: 1"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "idzm",
+            "username": "idzm"
+          },
+          "committer": {
+            "name": "idzm",
+            "username": "idzm"
+          },
+          "id": "0a933775b7846f63d5315d35a4666e86bf493a1b",
+          "message": "ci: Run pre-commit cosmetic hooks in CI",
+          "timestamp": "2026-11-12T09:07:17Z",
+          "url": "https://github.com/sav-oss-org/ptusa_main/pull/1759/commits/0a933775b7846f63d5315d35a4666e86bf493a1b"
+        },
+        "date": 1798535367612,
+        "tool": "googlecpp",
+        "benches": [
+          {
+            "name": "write_devices_service/\"no compression\"",
+            "value": 13.748446661821497,
+            "unit": "us/iter",
+            "extra": "iterations: 50911\ncpu: 13.747001532085404 us\nthreads: 1"
+          },
+          {
+            "name": "write_devices_service/\"with compression\"",
+            "value": 84.9718685905345,
+            "unit": "us/iter",
+            "extra": "iterations: 8074\ncpu: 84.94977569977704 us\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"clean\"/40",
+            "value": 24.669660174543353,
+            "unit": "ns/iter",
+            "extra": "iterations: 28423621\ncpu: 24.662692589378388 ns\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"clean\"/200",
+            "value": 112.05228491625564,
+            "unit": "ns/iter",
+            "extra": "iterations: 6218543\ncpu: 112.0503206297681 ns\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"clean\"/1000",
+            "value": 556.3666478913543,
+            "unit": "ns/iter",
+            "extra": "iterations: 1260520\ncpu: 556.2354901151907 ns\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"LF every 10th char\"/40",
+            "value": 24.64495593422536,
+            "unit": "ns/iter",
+            "extra": "iterations: 28439191\ncpu: 24.63960630947624 ns\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"LF every 10th char\"/200",
+            "value": 111.94345935455047,
+            "unit": "ns/iter",
+            "extra": "iterations: 6231411\ncpu: 111.92099237235361 ns\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"LF every 10th char\"/1000",
+            "value": 557.7338692790364,
+            "unit": "ns/iter",
+            "extra": "iterations: 1255973\ncpu: 557.6909495665906 ns\nthreads: 1"
           }
         ]
       }
