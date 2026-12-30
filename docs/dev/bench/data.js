@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1798614727366,
+  "lastUpdate": 1798615345552,
   "repoUrl": "https://github.com/sav-oss-org/ptusa_main",
   "entries": {
     "C++ Benchmark": [
@@ -142946,6 +142946,74 @@ window.BENCHMARK_DATA = {
             "value": 677.9233424708046,
             "unit": "ns/iter",
             "extra": "iterations: 1036754\ncpu: 677.8194480079173 ns\nthreads: 1"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "EuZireael",
+            "username": "EuZireael"
+          },
+          "committer": {
+            "name": "EuZireael",
+            "username": "EuZireael"
+          },
+          "id": "0a92633dcc05a202d878c039522d2a505ca94200",
+          "message": "fix: Keep alarm flags of other devices",
+          "timestamp": "2026-12-29T13:23:27Z",
+          "url": "https://github.com/sav-oss-org/ptusa_main/pull/1774/commits/0a92633dcc05a202d878c039522d2a505ca94200"
+        },
+        "date": 1798615345000,
+        "tool": "googlecpp",
+        "benches": [
+          {
+            "name": "write_devices_service/\"no compression\"",
+            "value": 11.582479459548681,
+            "unit": "us/iter",
+            "extra": "iterations: 60320\ncpu: 11.581652354111407 us\nthreads: 1"
+          },
+          {
+            "name": "write_devices_service/\"with compression\"",
+            "value": 62.548663068127745,
+            "unit": "us/iter",
+            "extra": "iterations: 11023\ncpu: 62.519112673500864 us\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"clean\"/40",
+            "value": 33.01049484978996,
+            "unit": "ns/iter",
+            "extra": "iterations: 21416600\ncpu: 33.00078957444226 ns\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"clean\"/200",
+            "value": 118.70769658458991,
+            "unit": "ns/iter",
+            "extra": "iterations: 5902904\ncpu: 118.6596830983529 ns\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"clean\"/1000",
+            "value": 536.8464496473205,
+            "unit": "ns/iter",
+            "extra": "iterations: 1307011\ncpu: 536.5746960048539 ns\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"LF every 10th char\"/40",
+            "value": 32.72744727317159,
+            "unit": "ns/iter",
+            "extra": "iterations: 21450987\ncpu: 32.719037310497654 ns\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"LF every 10th char\"/200",
+            "value": 117.78210940237017,
+            "unit": "ns/iter",
+            "extra": "iterations: 5938829\ncpu: 117.77959257624697 ns\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"LF every 10th char\"/1000",
+            "value": 532.6368847339517,
+            "unit": "ns/iter",
+            "extra": "iterations: 1314533\ncpu: 532.5979461907767 ns\nthreads: 1"
           }
         ]
       }
