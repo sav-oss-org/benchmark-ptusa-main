@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1798614499015,
+  "lastUpdate": 1798614727366,
   "repoUrl": "https://github.com/sav-oss-org/ptusa_main",
   "entries": {
     "C++ Benchmark": [
@@ -142878,6 +142878,74 @@ window.BENCHMARK_DATA = {
             "value": 556.2945223211318,
             "unit": "ns/iter",
             "extra": "iterations: 1259256\ncpu: 556.1376336503461 ns\nthreads: 1"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "EuZireael",
+            "username": "EuZireael"
+          },
+          "committer": {
+            "name": "EuZireael",
+            "username": "EuZireael"
+          },
+          "id": "1a7f943592074d2ffdc66cada8e7bc0cd6a09851",
+          "message": "fix: Bound the failed device list",
+          "timestamp": "2026-12-29T13:23:27Z",
+          "url": "https://github.com/sav-oss-org/ptusa_main/pull/1773/commits/1a7f943592074d2ffdc66cada8e7bc0cd6a09851"
+        },
+        "date": 1798614726985,
+        "tool": "googlecpp",
+        "benches": [
+          {
+            "name": "write_devices_service/\"no compression\"",
+            "value": 15.578202403555899,
+            "unit": "us/iter",
+            "extra": "iterations: 44767\ncpu: 15.575020372149128 us\nthreads: 1"
+          },
+          {
+            "name": "write_devices_service/\"with compression\"",
+            "value": 88.47167091674024,
+            "unit": "us/iter",
+            "extra": "iterations: 7843\ncpu: 88.45093522886651 us\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"clean\"/40",
+            "value": 28.980829014214667,
+            "unit": "ns/iter",
+            "extra": "iterations: 24159634\ncpu: 28.974864147362496 ns\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"clean\"/200",
+            "value": 148.86008292408758,
+            "unit": "ns/iter",
+            "extra": "iterations: 4729144\ncpu: 148.82713340934427 ns\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"clean\"/1000",
+            "value": 682.0514671014333,
+            "unit": "ns/iter",
+            "extra": "iterations: 1039635\ncpu: 682.0477177086187 ns\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"LF every 10th char\"/40",
+            "value": 29.158834350363396,
+            "unit": "ns/iter",
+            "extra": "iterations: 24003542\ncpu: 29.159982680889346 ns\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"LF every 10th char\"/200",
+            "value": 148.42609361023216,
+            "unit": "ns/iter",
+            "extra": "iterations: 4686496\ncpu: 148.42695608830144 ns\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"LF every 10th char\"/1000",
+            "value": 677.9233424708046,
+            "unit": "ns/iter",
+            "extra": "iterations: 1036754\ncpu: 677.8194480079173 ns\nthreads: 1"
           }
         ]
       }
