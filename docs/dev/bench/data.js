@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1798615345552,
+  "lastUpdate": 1798615578226,
   "repoUrl": "https://github.com/sav-oss-org/ptusa_main",
   "entries": {
     "C++ Benchmark": [
@@ -143014,6 +143014,74 @@ window.BENCHMARK_DATA = {
             "value": 532.6368847339517,
             "unit": "ns/iter",
             "extra": "iterations: 1314533\ncpu: 532.5979461907767 ns\nthreads: 1"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "EuZireael",
+            "username": "EuZireael"
+          },
+          "committer": {
+            "name": "EuZireael",
+            "username": "EuZireael"
+          },
+          "id": "47e2faaecc4e9751cb9c948dd8a8eeeeb9c1083d",
+          "message": "fix: Detect a stuck GEA valve",
+          "timestamp": "2026-12-29T13:23:27Z",
+          "url": "https://github.com/sav-oss-org/ptusa_main/pull/1775/commits/47e2faaecc4e9751cb9c948dd8a8eeeeb9c1083d"
+        },
+        "date": 1798615577691,
+        "tool": "googlecpp",
+        "benches": [
+          {
+            "name": "write_devices_service/\"no compression\"",
+            "value": 9.759447310294386,
+            "unit": "us/iter",
+            "extra": "iterations: 71532\ncpu: 9.75867429961416 us\nthreads: 1"
+          },
+          {
+            "name": "write_devices_service/\"with compression\"",
+            "value": 72.69491788550243,
+            "unit": "us/iter",
+            "extra": "iterations: 9572\ncpu: 72.68407229419138 us\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"clean\"/40",
+            "value": 19.61264827492207,
+            "unit": "ns/iter",
+            "extra": "iterations: 35779567\ncpu: 19.611101386442158 ns\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"clean\"/200",
+            "value": 100.13141479140621,
+            "unit": "ns/iter",
+            "extra": "iterations: 7015953\ncpu: 100.12845011932095 ns\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"clean\"/1000",
+            "value": 449.6340600748712,
+            "unit": "ns/iter",
+            "extra": "iterations: 1415634\ncpu: 449.60532736568933 ns\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"LF every 10th char\"/40",
+            "value": 19.973972462312034,
+            "unit": "ns/iter",
+            "extra": "iterations: 36034834\ncpu: 19.968610622710244 ns\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"LF every 10th char\"/200",
+            "value": 99.139190832165,
+            "unit": "ns/iter",
+            "extra": "iterations: 6751084\ncpu: 99.13039505951933 ns\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"LF every 10th char\"/1000",
+            "value": 452.29228105740776,
+            "unit": "ns/iter",
+            "extra": "iterations: 1553775\ncpu: 452.28053418287726 ns\nthreads: 1"
           }
         ]
       }
