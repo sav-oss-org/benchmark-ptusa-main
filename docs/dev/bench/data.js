@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1798634824934,
+  "lastUpdate": 1798635034673,
   "repoUrl": "https://github.com/sav-oss-org/ptusa_main",
   "entries": {
     "C++ Benchmark": [
@@ -144442,6 +144442,74 @@ window.BENCHMARK_DATA = {
             "value": 531.1668349653527,
             "unit": "ns/iter",
             "extra": "iterations: 1318093\ncpu: 531.112634692696 ns\nthreads: 1"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "SergeiSilakov",
+            "username": "SergeiSilakov"
+          },
+          "committer": {
+            "name": "SergeiSilakov",
+            "username": "SergeiSilakov"
+          },
+          "id": "b912b09a0c0bd0fa583b04b3b3877ee991f959d6",
+          "message": "fix: Honor disabled CIP water tank flag",
+          "timestamp": "2026-11-10T15:49:27Z",
+          "url": "https://github.com/sav-oss-org/ptusa_main/pull/1720/commits/b912b09a0c0bd0fa583b04b3b3877ee991f959d6"
+        },
+        "date": 1798635034008,
+        "tool": "googlecpp",
+        "benches": [
+          {
+            "name": "write_devices_service/\"no compression\"",
+            "value": 9.392059202977997,
+            "unit": "us/iter",
+            "extra": "iterations: 71466\ncpu: 9.391391822684913 us\nthreads: 1"
+          },
+          {
+            "name": "write_devices_service/\"with compression\"",
+            "value": 65.04864779404917,
+            "unit": "us/iter",
+            "extra": "iterations: 10721\ncpu: 65.00293330846003 us\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"clean\"/40",
+            "value": 20.455775897820764,
+            "unit": "ns/iter",
+            "extra": "iterations: 32144587\ncpu: 20.445886176730156 ns\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"clean\"/200",
+            "value": 102.60760138553088,
+            "unit": "ns/iter",
+            "extra": "iterations: 6652182\ncpu: 102.50767492531024 ns\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"clean\"/1000",
+            "value": 470.8171576436214,
+            "unit": "ns/iter",
+            "extra": "iterations: 1475867\ncpu: 470.6359014735067 ns\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"LF every 10th char\"/40",
+            "value": 21.82353632235012,
+            "unit": "ns/iter",
+            "extra": "iterations: 32737502\ncpu: 21.81705928570847 ns\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"LF every 10th char\"/200",
+            "value": 113.76262284186788,
+            "unit": "ns/iter",
+            "extra": "iterations: 6855053\ncpu: 113.75099419362618 ns\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"LF every 10th char\"/1000",
+            "value": 486.6542257670185,
+            "unit": "ns/iter",
+            "extra": "iterations: 1468195\ncpu: 486.6402739418132 ns\nthreads: 1"
           }
         ]
       }
