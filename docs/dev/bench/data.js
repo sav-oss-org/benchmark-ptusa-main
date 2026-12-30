@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1798631425182,
+  "lastUpdate": 1798632538450,
   "repoUrl": "https://github.com/sav-oss-org/ptusa_main",
   "entries": {
     "C++ Benchmark": [
@@ -143762,6 +143762,74 @@ window.BENCHMARK_DATA = {
             "value": 717.2516587890987,
             "unit": "ns/iter",
             "extra": "iterations: 976616\ncpu: 717.193476248597 ns\nthreads: 1"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "EuZireael",
+            "username": "EuZireael"
+          },
+          "committer": {
+            "name": "EuZireael",
+            "username": "EuZireael"
+          },
+          "id": "ca2d7832c23376497466004624a87d5efe4d1d9d",
+          "message": "fix: Do not run steps with zero duration",
+          "timestamp": "2026-12-29T13:23:27Z",
+          "url": "https://github.com/sav-oss-org/ptusa_main/pull/1778/commits/ca2d7832c23376497466004624a87d5efe4d1d9d"
+        },
+        "date": 1798632537705,
+        "tool": "googlecpp",
+        "benches": [
+          {
+            "name": "write_devices_service/\"no compression\"",
+            "value": 17.20193478049126,
+            "unit": "us/iter",
+            "extra": "iterations: 41046\ncpu: 17.200568240510645 us\nthreads: 1"
+          },
+          {
+            "name": "write_devices_service/\"with compression\"",
+            "value": 107.0982396503959,
+            "unit": "us/iter",
+            "extra": "iterations: 6522\ncpu: 107.06884176632936 us\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"clean\"/40",
+            "value": 28.103686350652175,
+            "unit": "ns/iter",
+            "extra": "iterations: 24923782\ncpu: 28.09882296354541 ns\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"clean\"/200",
+            "value": 138.76875150752383,
+            "unit": "ns/iter",
+            "extra": "iterations: 4987479\ncpu: 138.7497094223354 ns\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"clean\"/1000",
+            "value": 638.8125949393847,
+            "unit": "ns/iter",
+            "extra": "iterations: 1077004\ncpu: 638.8081019197704 ns\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"LF every 10th char\"/40",
+            "value": 28.086401163149006,
+            "unit": "ns/iter",
+            "extra": "iterations: 24880047\ncpu: 28.08439248527145 ns\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"LF every 10th char\"/200",
+            "value": 138.44907278823442,
+            "unit": "ns/iter",
+            "extra": "iterations: 5065887\ncpu: 138.43887102100763 ns\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"LF every 10th char\"/1000",
+            "value": 637.2193552255881,
+            "unit": "ns/iter",
+            "extra": "iterations: 1100106\ncpu: 637.1650595488073 ns\nthreads: 1"
           }
         ]
       }
