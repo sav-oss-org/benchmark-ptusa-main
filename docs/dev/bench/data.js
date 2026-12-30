@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1798632618798,
+  "lastUpdate": 1798632816504,
   "repoUrl": "https://github.com/sav-oss-org/ptusa_main",
   "entries": {
     "C++ Benchmark": [
@@ -143898,6 +143898,74 @@ window.BENCHMARK_DATA = {
             "value": 640.2596537925076,
             "unit": "ns/iter",
             "extra": "iterations: 1103038\ncpu: 640.1522803384827 ns\nthreads: 1"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "EuZireael",
+            "username": "EuZireael"
+          },
+          "committer": {
+            "name": "EuZireael",
+            "username": "EuZireael"
+          },
+          "id": "30ad40f78a88e8d8e243df0021c30202f59a95d5",
+          "message": "fix: Close the bottom mixproof valve",
+          "timestamp": "2026-12-29T13:23:27Z",
+          "url": "https://github.com/sav-oss-org/ptusa_main/pull/1776/commits/30ad40f78a88e8d8e243df0021c30202f59a95d5"
+        },
+        "date": 1798632816171,
+        "tool": "googlecpp",
+        "benches": [
+          {
+            "name": "write_devices_service/\"no compression\"",
+            "value": 12.504111272271643,
+            "unit": "us/iter",
+            "extra": "iterations: 55845\ncpu: 12.502159566657713 us\nthreads: 1"
+          },
+          {
+            "name": "write_devices_service/\"with compression\"",
+            "value": 77.4122761408965,
+            "unit": "us/iter",
+            "extra": "iterations: 9028\ncpu: 77.38408296411164 us\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"clean\"/40",
+            "value": 35.80832951994623,
+            "unit": "ns/iter",
+            "extra": "iterations: 19394395\ncpu: 35.783553908229685 ns\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"clean\"/200",
+            "value": 129.5062639512788,
+            "unit": "ns/iter",
+            "extra": "iterations: 5333295\ncpu: 129.44391319062606 ns\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"clean\"/1000",
+            "value": 577.3470451153673,
+            "unit": "ns/iter",
+            "extra": "iterations: 1214819\ncpu: 577.0344405215923 ns\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"LF every 10th char\"/40",
+            "value": 35.24666091718877,
+            "unit": "ns/iter",
+            "extra": "iterations: 19718888\ncpu: 35.23405234615664 ns\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"LF every 10th char\"/200",
+            "value": 127.59005057461215,
+            "unit": "ns/iter",
+            "extra": "iterations: 5475673\ncpu: 127.58178364559025 ns\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"LF every 10th char\"/1000",
+            "value": 578.2072812093039,
+            "unit": "ns/iter",
+            "extra": "iterations: 1213260\ncpu: 578.0277343685607 ns\nthreads: 1"
           }
         ]
       }
