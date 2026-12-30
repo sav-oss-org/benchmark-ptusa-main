@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1798633893394,
+  "lastUpdate": 1798634005814,
   "repoUrl": "https://github.com/sav-oss-org/ptusa_main",
   "entries": {
     "C++ Benchmark": [
@@ -144102,6 +144102,74 @@ window.BENCHMARK_DATA = {
             "value": 668.0512571333472,
             "unit": "ns/iter",
             "extra": "iterations: 1047542\ncpu: 667.9788170784561 ns\nthreads: 1"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "EuZireael",
+            "username": "EuZireael"
+          },
+          "committer": {
+            "name": "EuZireael",
+            "username": "EuZireael"
+          },
+          "id": "36e7d1253c0ba4e56a20eaf0813a1214bb762811",
+          "message": "fix: Report Altivar motor start failure",
+          "timestamp": "2026-12-29T13:23:27Z",
+          "url": "https://github.com/sav-oss-org/ptusa_main/pull/1786/commits/36e7d1253c0ba4e56a20eaf0813a1214bb762811"
+        },
+        "date": 1798634005325,
+        "tool": "googlecpp",
+        "benches": [
+          {
+            "name": "write_devices_service/\"no compression\"",
+            "value": 15.85455008543217,
+            "unit": "us/iter",
+            "extra": "iterations: 43895\ncpu: 15.854497778790297 us\nthreads: 1"
+          },
+          {
+            "name": "write_devices_service/\"with compression\"",
+            "value": 90.38261044853995,
+            "unit": "us/iter",
+            "extra": "iterations: 7714\ncpu: 90.36827625097226 us\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"clean\"/40",
+            "value": 29.385651324648745,
+            "unit": "ns/iter",
+            "extra": "iterations: 23818575\ncpu: 29.385491239505313 ns\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"clean\"/200",
+            "value": 150.30877352148204,
+            "unit": "ns/iter",
+            "extra": "iterations: 4636029\ncpu: 150.28587957495515 ns\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"clean\"/1000",
+            "value": 685.3548101378688,
+            "unit": "ns/iter",
+            "extra": "iterations: 1045469\ncpu: 685.28389937913 ns\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"LF every 10th char\"/40",
+            "value": 29.86881100649016,
+            "unit": "ns/iter",
+            "extra": "iterations: 23855454\ncpu: 29.86750568654025 ns\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"LF every 10th char\"/200",
+            "value": 148.34555166761447,
+            "unit": "ns/iter",
+            "extra": "iterations: 4623980\ncpu: 148.33587126241878 ns\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"LF every 10th char\"/1000",
+            "value": 686.7020815055981,
+            "unit": "ns/iter",
+            "extra": "iterations: 1039536\ncpu: 686.489197103323 ns\nthreads: 1"
           }
         ]
       }
