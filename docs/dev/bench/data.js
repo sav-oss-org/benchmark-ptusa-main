@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1798626380571,
+  "lastUpdate": 1798627214424,
   "repoUrl": "https://github.com/sav-oss-org/ptusa_main",
   "entries": {
     "C++ Benchmark": [
@@ -143150,6 +143150,74 @@ window.BENCHMARK_DATA = {
             "value": 555.9468533201288,
             "unit": "ns/iter",
             "extra": "iterations: 1259232\ncpu: 555.9173075334808 ns\nthreads: 1"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "SergeiSilakov",
+            "username": "SergeiSilakov"
+          },
+          "committer": {
+            "name": "SergeiSilakov",
+            "username": "SergeiSilakov"
+          },
+          "id": "6d858a9570970b7dcdea8a636c6756c46f3fd59b",
+          "message": "fix: Report valve position in MSA Modbus coils",
+          "timestamp": "2026-11-10T15:49:27Z",
+          "url": "https://github.com/sav-oss-org/ptusa_main/pull/1749/commits/6d858a9570970b7dcdea8a636c6756c46f3fd59b"
+        },
+        "date": 1798627213817,
+        "tool": "googlecpp",
+        "benches": [
+          {
+            "name": "write_devices_service/\"no compression\"",
+            "value": 13.759774635144474,
+            "unit": "us/iter",
+            "extra": "iterations: 50842\ncpu: 13.755150308799813 us\nthreads: 1"
+          },
+          {
+            "name": "write_devices_service/\"with compression\"",
+            "value": 88.99791820348884,
+            "unit": "us/iter",
+            "extra": "iterations: 7971\ncpu: 88.97705055827373 us\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"clean\"/40",
+            "value": 24.590042772072767,
+            "unit": "ns/iter",
+            "extra": "iterations: 28272186\ncpu: 24.587318610594888 ns\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"clean\"/200",
+            "value": 112.07520714768106,
+            "unit": "ns/iter",
+            "extra": "iterations: 6254113\ncpu: 112.06346815287799 ns\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"clean\"/1000",
+            "value": 556.2952002537133,
+            "unit": "ns/iter",
+            "extra": "iterations: 1258129\ncpu: 556.1565308485855 ns\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"LF every 10th char\"/40",
+            "value": 24.578409431424433,
+            "unit": "ns/iter",
+            "extra": "iterations: 28442873\ncpu: 24.572955305886314 ns\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"LF every 10th char\"/200",
+            "value": 112.02288648765254,
+            "unit": "ns/iter",
+            "extra": "iterations: 6246131\ncpu: 111.98324098549965 ns\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"LF every 10th char\"/1000",
+            "value": 556.0333490496926,
+            "unit": "ns/iter",
+            "extra": "iterations: 1230140\ncpu: 555.973720064383 ns\nthreads: 1"
           }
         ]
       }
