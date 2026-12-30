@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1798634294166,
+  "lastUpdate": 1798634339352,
   "repoUrl": "https://github.com/sav-oss-org/ptusa_main",
   "entries": {
     "C++ Benchmark": [
@@ -144238,6 +144238,74 @@ window.BENCHMARK_DATA = {
             "value": 569.610344012979,
             "unit": "ns/iter",
             "extra": "iterations: 1261464\ncpu: 569.484842215077 ns\nthreads: 1"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "EuZireael",
+            "username": "EuZireael"
+          },
+          "committer": {
+            "name": "EuZireael",
+            "username": "EuZireael"
+          },
+          "id": "3fbcf17820510d4347f5194bde7332a7f7df72c8",
+          "message": "fix: Do not hang on fatal signals",
+          "timestamp": "2026-12-29T13:23:27Z",
+          "url": "https://github.com/sav-oss-org/ptusa_main/pull/1779/commits/3fbcf17820510d4347f5194bde7332a7f7df72c8"
+        },
+        "date": 1798634338796,
+        "tool": "googlecpp",
+        "benches": [
+          {
+            "name": "write_devices_service/\"no compression\"",
+            "value": 11.566323959747589,
+            "unit": "us/iter",
+            "extra": "iterations: 60418\ncpu: 11.565847048892715 us\nthreads: 1"
+          },
+          {
+            "name": "write_devices_service/\"with compression\"",
+            "value": 61.836594604156744,
+            "unit": "us/iter",
+            "extra": "iterations: 11305\ncpu: 61.80957691287041 us\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"clean\"/40",
+            "value": 32.48020903011038,
+            "unit": "ns/iter",
+            "extra": "iterations: 21603969\ncpu: 32.479502724707665 ns\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"clean\"/200",
+            "value": 117.36450885748638,
+            "unit": "ns/iter",
+            "extra": "iterations: 5972014\ncpu: 117.36035799648158 ns\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"clean\"/1000",
+            "value": 530.6216698785071,
+            "unit": "ns/iter",
+            "extra": "iterations: 1320635\ncpu: 530.611855660345 ns\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"LF every 10th char\"/40",
+            "value": 32.43247768807503,
+            "unit": "ns/iter",
+            "extra": "iterations: 21548455\ncpu: 32.431716473408436 ns\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"LF every 10th char\"/200",
+            "value": 118.48233958223089,
+            "unit": "ns/iter",
+            "extra": "iterations: 5932136\ncpu: 118.48055472767308 ns\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"LF every 10th char\"/1000",
+            "value": 530.5354569393801,
+            "unit": "ns/iter",
+            "extra": "iterations: 1319234\ncpu: 530.5306776508189 ns\nthreads: 1"
           }
         ]
       }
