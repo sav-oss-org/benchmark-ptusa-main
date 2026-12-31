@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1798710998898,
+  "lastUpdate": 1798715527088,
   "repoUrl": "https://github.com/sav-oss-org/ptusa_main",
   "entries": {
     "C++ Benchmark": [
@@ -144986,6 +144986,74 @@ window.BENCHMARK_DATA = {
             "value": 638.3823525106225,
             "unit": "ns/iter",
             "extra": "iterations: 1093028\ncpu: 638.3640611219481 ns\nthreads: 1"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "idzm",
+            "username": "idzm"
+          },
+          "committer": {
+            "name": "idzm",
+            "username": "idzm"
+          },
+          "id": "a1247929397881c1cadd8356787c535f317e0e96",
+          "message": "build: Use the vendored Lua for toluapp",
+          "timestamp": "2026-11-12T09:07:17Z",
+          "url": "https://github.com/sav-oss-org/ptusa_main/pull/1790/commits/a1247929397881c1cadd8356787c535f317e0e96"
+        },
+        "date": 1798715526643,
+        "tool": "googlecpp",
+        "benches": [
+          {
+            "name": "write_devices_service/\"no compression\"",
+            "value": 9.232764067461005,
+            "unit": "us/iter",
+            "extra": "iterations: 76844\ncpu: 9.230392652646922 us\nthreads: 1"
+          },
+          {
+            "name": "write_devices_service/\"with compression\"",
+            "value": 70.25769681113938,
+            "unit": "us/iter",
+            "extra": "iterations: 10129\ncpu: 70.24308381873827 us\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"clean\"/40",
+            "value": 18.309961192133287,
+            "unit": "ns/iter",
+            "extra": "iterations: 38041772\ncpu: 18.309824920879077 ns\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"clean\"/200",
+            "value": 92.94594785386734,
+            "unit": "ns/iter",
+            "extra": "iterations: 7252811\ncpu: 92.92594278273627 ns\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"clean\"/1000",
+            "value": 430.52901801462,
+            "unit": "ns/iter",
+            "extra": "iterations: 1672754\ncpu: 430.4994237048601 ns\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"LF every 10th char\"/40",
+            "value": 18.097198993573496,
+            "unit": "ns/iter",
+            "extra": "iterations: 38454071\ncpu: 18.09572892815432 ns\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"LF every 10th char\"/200",
+            "value": 93.97650885298549,
+            "unit": "ns/iter",
+            "extra": "iterations: 7653181\ncpu: 93.97574655558257 ns\nthreads: 1"
+          },
+          {
+            "name": "write_log_record/\"LF every 10th char\"/1000",
+            "value": 437.74532167676415,
+            "unit": "ns/iter",
+            "extra": "iterations: 1605276\ncpu: 437.7243259103108 ns\nthreads: 1"
           }
         ]
       }
